@@ -1,0 +1,162 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    background-color: rgb(231, 135, 18);
+    width: 80%;
+    margin: auto;
+}
+ #mainHeader{
+    height: 100px;
+ 
+    flex-direction: column; /* يصيروا فوق بعض */
+        text-align: center;
+   background-color: rgb(21, 13, 13);
+  
+}
+
+
+.logo{
+    color: white;
+}
+
+nav ul li{
+    display: inline-block;
+    padding: 0 30PX;
+  
+}
+nav ul li a{
+    color: brown;
+    background-color: cyan;
+    text-decoration: none;
+}
+#hero{
+    padding: 0;
+    background-image: url(../imges/WhatsApp\ Image\ 2026-04-23\ at\ 1.45.44\ PM.jpeg);
+    background-size: cover;
+    background-repeat:no-repeat ;
+    height: 100vh;
+    padding: 150px;z
+}
+#hero p{
+    color: white;
+}
+span{
+    background-color: rgb(240, 124, 22);
+}
+#history{
+    display: flex;
+    
+}
+#history div{
+   
+    width: calc(100% /2);
+}
+#history .ldiv img{
+    max-width: 100%;
+    object-fit: cover;
+    height: 500px;
+}
+#history .rdiv{
+    padding: 140px;
+    padding-left: 150px;
+    background-color: rgb(23, 21, 24);
+}
+#history p{
+    color: white;
+}
+button{
+    background-color: black;
+   
+    
+}
+button a{
+text-decoration: none;
+color: chartreuse;
+}
+h1{
+    color: white;
+}
+p{
+    color: rgb(4, 3, 3);
+}
+#great{
+    display: flex;
+}
+#great div{
+    width: calc(100% /3);
+    padding: 70px;
+}
+#great .free {
+    background-color: chocolate;
+}
+footer{
+    height: 40px;
+    background-color: black;
+}
+footer p{
+    color: white;
+  
+}
+#main{
+    background-image: url(../imges/WhatsApp\ Image\ 2026-04-23\ at\ 1.45.20\ PM.jpeg);
+    height: 85vh;
+}
+#title h1{
+    color: black;
+}
+input{
+    width: 500px;
+}
+#box{
+    height: 50px;
+}
+#form label{
+    color: rgb(197, 252, 14);
+    background-color: rgb(255, 5, 5);
+}
+#form button{
+    color: white;
+}
+@media (max-width: 768px) {
+    #BS {
+        flex-direction: column; /* يصيروا فوق بعض */
+        text-align: center;
+    }
+
+    #BS div {
+        width: 100%;
+    }
+}
+
+#BS h1{
+    color: black;
+
+}
+#BS p {
+    font-size: 18px;
+}
+#BS .HOTELBS {
+    padding-top: 0;  /* ❌ احذف */
+}
+#Lorem{
+    background-repeat: no-repeat;
+   background-size: cover;
+    background-image: url(../imges/WhatsApp\ Image\ 2026-04-23\ at\ 1.45.19\ PM\ \(1\).jpeg);
+    color: white;
+    height: 100vh;
+    padding: 150px;
+}
+#Lorem p{
+    color: white;
+}
+.lorem2{
+    background-color: chocolate;
+}
+.lorem3{
+    background-color: chocolate;
+}
